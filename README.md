@@ -166,7 +166,7 @@ Before running this project, ensure you have:
 ### Step 1: Clone or Download the Project
 
 ```bash
-cd C:\Users\Dell\Downloads\ADB
+https://github.com/UmarNawaz116/Movie_backend
 ```
 
 ### Step 2: Create Virtual Environment (Recommended)
@@ -203,8 +203,8 @@ This will install:
 Create or update the `.env` file in the root directory:
 
 ```env
-MONGO_URI=mongodb+srv://umar_nawaz:qaz123wsx@cluster0.qidbrfr.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0
-DB_NAME=sample_mflix
+MONGO_URI=Mongo DB Atlas link
+DB_NAME=database name
 ```
 
 **Configuration Parameters:**

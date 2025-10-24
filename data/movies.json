@@ -1,0 +1,302 @@
+[
+  {
+    "title": "The Shawshank Redemption",
+    "release_year": 1994,
+    "genres": ["Drama", "Crime"],
+    "cast": [
+      {"name": "Tim Robbins", "role": "Andy Dufresne"},
+      {"name": "Morgan Freeman", "role": "Ellis Boyd 'Red' Redding"}
+    ],
+    "director": "Frank Darabont",
+    "avg_rating": 9.3,
+    "watch_count": 1520
+  },
+  {
+    "title": "The Godfather",
+    "release_year": 1972,
+    "genres": ["Crime", "Drama"],
+    "cast": [
+      {"name": "Marlon Brando", "role": "Vito Corleone"},
+      {"name": "Al Pacino", "role": "Michael Corleone"}
+    ],
+    "director": "Francis Ford Coppola",
+    "avg_rating": 9.2,
+    "watch_count": 1450
+  },
+  {
+    "title": "The Dark Knight",
+    "release_year": 2008,
+    "genres": ["Action", "Crime", "Drama"],
+    "cast": [
+      {"name": "Christian Bale", "role": "Bruce Wayne"},
+      {"name": "Heath Ledger", "role": "Joker"}
+    ],
+    "director": "Christopher Nolan",
+    "avg_rating": 9.0,
+    "watch_count": 1890
+  },
+  {
+    "title": "Pulp Fiction",
+    "release_year": 1994,
+    "genres": ["Crime", "Drama"],
+    "cast": [
+      {"name": "John Travolta", "role": "Vincent Vega"},
+      {"name": "Samuel L. Jackson", "role": "Jules Winnfield"}
+    ],
+    "director": "Quentin Tarantino",
+    "avg_rating": 8.9,
+    "watch_count": 1320
+  },
+  {
+    "title": "Forrest Gump",
+    "release_year": 1994,
+    "genres": ["Drama", "Romance"],
+    "cast": [
+      {"name": "Tom Hanks", "role": "Forrest Gump"},
+      {"name": "Robin Wright", "role": "Jenny Curran"}
+    ],
+    "director": "Robert Zemeckis",
+    "avg_rating": 8.8,
+    "watch_count": 1680
+  },
+  {
+    "title": "Inception",
+    "release_year": 2010,
+    "genres": ["Action", "Sci-Fi", "Thriller"],
+    "cast": [
+      {"name": "Leonardo DiCaprio", "role": "Cobb"},
+      {"name": "Joseph Gordon-Levitt", "role": "Arthur"}
+    ],
+    "director": "Christopher Nolan",
+    "avg_rating": 8.8,
+    "watch_count": 2100
+  },
+  {
+    "title": "The Matrix",
+    "release_year": 1999,
+    "genres": ["Action", "Sci-Fi"],
+    "cast": [
+      {"name": "Keanu Reeves", "role": "Neo"},
+      {"name": "Laurence Fishburne", "role": "Morpheus"}
+    ],
+    "director": "Lana Wachowski",
+    "avg_rating": 8.7,
+    "watch_count": 1755
+  },
+  {
+    "title": "Goodfellas",
+    "release_year": 1990,
+    "genres": ["Crime", "Drama"],
+    "cast": [
+      {"name": "Robert De Niro", "role": "James Conway"},
+      {"name": "Ray Liotta", "role": "Henry Hill"}
+    ],
+    "director": "Martin Scorsese",
+    "avg_rating": 8.7,
+    "watch_count": 980
+  },
+  {
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "release_year": 2001,
+    "genres": ["Adventure", "Fantasy"],
+    "cast": [
+      {"name": "Elijah Wood", "role": "Frodo"},
+      {"name": "Ian McKellen", "role": "Gandalf"}
+    ],
+    "director": "Peter Jackson",
+    "avg_rating": 8.8,
+    "watch_count": 1920
+  },
+  {
+    "title": "Star Wars: Episode V - The Empire Strikes Back",
+    "release_year": 1980,
+    "genres": ["Action", "Adventure", "Fantasy"],
+    "cast": [
+      {"name": "Mark Hamill", "role": "Luke Skywalker"},
+      {"name": "Harrison Ford", "role": "Han Solo"}
+    ],
+    "director": "Irvin Kershner",
+    "avg_rating": 8.7,
+    "watch_count": 1540
+  },
+  {
+    "title": "Fight Club",
+    "release_year": 1999,
+    "genres": ["Drama"],
+    "cast": [
+      {"name": "Brad Pitt", "role": "Tyler Durden"},
+      {"name": "Edward Norton", "role": "The Narrator"}
+    ],
+    "director": "David Fincher",
+    "avg_rating": 8.8,
+    "watch_count": 1430
+  },
+  {
+    "title": "Interstellar",
+    "release_year": 2014,
+    "genres": ["Adventure", "Drama", "Sci-Fi"],
+    "cast": [
+      {"name": "Matthew McConaughey", "role": "Cooper"},
+      {"name": "Anne Hathaway", "role": "Brand"}
+    ],
+    "director": "Christopher Nolan",
+    "avg_rating": 8.6,
+    "watch_count": 1850
+  },
+  {
+    "title": "The Silence of the Lambs",
+    "release_year": 1991,
+    "genres": ["Crime", "Drama", "Thriller"],
+    "cast": [
+      {"name": "Jodie Foster", "role": "Clarice Starling"},
+      {"name": "Anthony Hopkins", "role": "Hannibal Lecter"}
+    ],
+    "director": "Jonathan Demme",
+    "avg_rating": 8.6,
+    "watch_count": 1120
+  },
+  {
+    "title": "The Departed",
+    "release_year": 2006,
+    "genres": ["Crime", "Drama", "Thriller"],
+    "cast": [
+      {"name": "Leonardo DiCaprio", "role": "Billy Costigan"},
+      {"name": "Matt Damon", "role": "Colin Sullivan"}
+    ],
+    "director": "Martin Scorsese",
+    "avg_rating": 8.5,
+    "watch_count": 1280
+  },
+  {
+    "title": "Gladiator",
+    "release_year": 2000,
+    "genres": ["Action", "Adventure", "Drama"],
+    "cast": [
+      {"name": "Russell Crowe", "role": "Maximus"},
+      {"name": "Joaquin Phoenix", "role": "Commodus"}
+    ],
+    "director": "Ridley Scott",
+    "avg_rating": 8.5,
+    "watch_count": 1390
+  },
+  {
+    "title": "The Prestige",
+    "release_year": 2006,
+    "genres": ["Drama", "Mystery", "Sci-Fi"],
+    "cast": [
+      {"name": "Christian Bale", "role": "Alfred Borden"},
+      {"name": "Hugh Jackman", "role": "Robert Angier"}
+    ],
+    "director": "Christopher Nolan",
+    "avg_rating": 8.5,
+    "watch_count": 1150
+  },
+  {
+    "title": "The Green Mile",
+    "release_year": 1999,
+    "genres": ["Crime", "Drama", "Fantasy"],
+    "cast": [
+      {"name": "Tom Hanks", "role": "Paul Edgecomb"},
+      {"name": "Michael Clarke Duncan", "role": "John Coffey"}
+    ],
+    "director": "Frank Darabont",
+    "avg_rating": 8.6,
+    "watch_count": 1070
+  },
+  {
+    "title": "Saving Private Ryan",
+    "release_year": 1998,
+    "genres": ["Drama", "War"],
+    "cast": [
+      {"name": "Tom Hanks", "role": "Captain Miller"},
+      {"name": "Matt Damon", "role": "Private Ryan"}
+    ],
+    "director": "Steven Spielberg",
+    "avg_rating": 8.6,
+    "watch_count": 1340
+  },
+  {
+    "title": "The Usual Suspects",
+    "release_year": 1995,
+    "genres": ["Crime", "Mystery", "Thriller"],
+    "cast": [
+      {"name": "Kevin Spacey", "role": "Verbal Kint"},
+      {"name": "Gabriel Byrne", "role": "Dean Keaton"}
+    ],
+    "director": "Bryan Singer",
+    "avg_rating": 8.5,
+    "watch_count": 1010
+  },
+  {
+    "title": "The Lion King",
+    "release_year": 1994,
+    "genres": ["Animation", "Adventure", "Drama"],
+    "cast": [
+      {"name": "Matthew Broderick", "role": "Simba"},
+      {"name": "James Earl Jones", "role": "Mufasa"}
+    ],
+    "director": "Roger Allers",
+    "avg_rating": 8.5,
+    "watch_count": 1890
+  },
+  {
+    "title": "Back to the Future",
+    "release_year": 1985,
+    "genres": ["Adventure", "Comedy", "Sci-Fi"],
+    "cast": [
+      {"name": "Michael J. Fox", "role": "Marty McFly"},
+      {"name": "Christopher Lloyd", "role": "Doc Brown"}
+    ],
+    "director": "Robert Zemeckis",
+    "avg_rating": 8.5,
+    "watch_count": 1620
+  },
+  {
+    "title": "Jurassic Park",
+    "release_year": 1993,
+    "genres": ["Action", "Adventure", "Sci-Fi"],
+    "cast": [
+      {"name": "Sam Neill", "role": "Dr. Alan Grant"},
+      {"name": "Laura Dern", "role": "Dr. Ellie Sattler"}
+    ],
+    "director": "Steven Spielberg",
+    "avg_rating": 8.1,
+    "watch_count": 1780
+  },
+  {
+    "title": "Avengers: Endgame",
+    "release_year": 2019,
+    "genres": ["Action", "Adventure", "Drama"],
+    "cast": [
+      {"name": "Robert Downey Jr.", "role": "Tony Stark"},
+      {"name": "Chris Evans", "role": "Steve Rogers"}
+    ],
+    "director": "Anthony Russo",
+    "avg_rating": 8.4,
+    "watch_count": 2350
+  },
+  {
+    "title": "Spider-Man: No Way Home",
+    "release_year": 2021,
+    "genres": ["Action", "Adventure", "Sci-Fi"],
+    "cast": [
+      {"name": "Tom Holland", "role": "Peter Parker"},
+      {"name": "Zendaya", "role": "MJ"}
+    ],
+    "director": "Jon Watts",
+    "avg_rating": 8.3,
+    "watch_count": 2100
+  },
+  {
+    "title": "Dune",
+    "release_year": 2021,
+    "genres": ["Action", "Adventure", "Drama"],
+    "cast": [
+      {"name": "Timothée Chalamet", "role": "Paul Atreides"},
+      {"name": "Zendaya", "role": "Chani"}
+    ],
+    "director": "Denis Villeneuve",
+    "avg_rating": 8.0,
+    "watch_count": 1650
+  }
+]
